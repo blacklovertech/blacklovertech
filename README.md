@@ -1,5 +1,7 @@
 # BlackLoverTech
-
+```
+Simplicity is the ultimate sophistication. – Leonardo da Vinci
+```
 **We protect systems.** Cybersecurity and rapid response.
 
 > What happened? What's exposed? How do we prove it? How do we defend, fast?
